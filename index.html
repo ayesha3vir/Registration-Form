@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form id="registrationForm">
+
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="fullName">
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="email">
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="password">
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword">
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="text" id="phone">
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Gender</label>
+        <div class="gender-box">
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+        </div>
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Course Selection</label>
+        <select id="course">
+          <option value="">Select Course</option>
+          <option>Web Development</option>
+          <option>Graphic Design</option>
+          <option>Data Science</option>
+          <option>Artificial Intelligence</option>
+        </select>
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>Hobbies</label>
+        <div class="hobby-box">
+          <label><input type="checkbox" value="Reading"> Reading</label>
+          <label><input type="checkbox" value="Sports"> Sports</label>
+          <label><input type="checkbox" value="Coding"> Coding</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Message/About Yourself</label>
+        <textarea id="message"></textarea>
+        <small class="error"></small>
+      </div>
+
+      <button type="submit">Register</button>
+
+    </form>
+
+    <div class="output">
+      <h3>Submitted Students</h3>
+      <div id="studentData"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
